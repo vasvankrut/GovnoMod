@@ -1,0 +1,55 @@
+package org.kadon.figurka
+
+import net.minecraft.sounds.SoundEvent
+import net.minecraft.sounds.SoundEvents
+import net.minecraft.world.effect.MobEffectInstance
+import net.minecraft.world.effect.MobEffects
+import net.minecraft.world.entity.LivingEntity
+import net.minecraft.world.entity.player.Player
+import net.minecraft.world.item.Item
+import net.minecraft.world.item.ItemStack
+import net.minecraft.world.item.UseAnim
+import net.minecraft.world.level.Level
+
+class EnergyDrinkItem(properties: Properties) : Item(properties) {
+
+    companion object {
+        const val NBT_DRINK_COUNT = "figurka_energy_count"
+    }
+
+    override fun getUseAnimation(stack: ItemStack): UseAnim = UseAnim.DRINK
+
+    override fun getDrinkingSound(): SoundEvent = SoundEvents.GENERIC_DRINK
+
+    override fun getEatingSound(): SoundEvent = SoundEvents.GENERIC_DRINK
+
+    override fun finishUsingItem(stack: ItemStack, level: Level, entity: LivingEntity): ItemStack {
+
+        val isWhite = stack.`is`(ModItems.WHITE_ENERGY_DRINK)
+        val isMonstor = stack.`is`(ModItems.ENERGY_DRINK)
+        val result = super.finishUsingItem(stack, level, entity)
+
+        if (!level.isClientSide && entity is Player) {
+            val data = entity.persistentData
+            val newCount = data.getInt(NBT_DRINK_COUNT) + 1
+            data.putInt(NBT_DRINK_COUNT, newCount)
+
+            if (newCount > 3) {
+
+                entity.removeEffect(MobEffects.MOVEMENT_SPEED)
+                entity.removeEffect(MobEffects.DIG_SPEED)
+                entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
+            } else {
+
+                if (isWhite) {
+                    entity.addEffect(MobEffectInstance(MobEffects.DIG_SPEED, 900, 0))
+                } else if (isMonstor) {
+                    entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0))
+                }
+            }
+        }
+
+        return result
+    }
+}

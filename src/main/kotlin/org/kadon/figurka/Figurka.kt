@@ -13,6 +13,8 @@ import org.apache.logging.log4j.LogManager
 import org.apache.logging.log4j.Logger
 import thedarkcolour.kotlinforforge.neoforge.forge.MOD_BUS
 import thedarkcolour.kotlinforforge.neoforge.forge.runForDist
+import net.neoforged.neoforge.common.NeoForge
+
 
 /**
  * Main mod class.
@@ -29,6 +31,10 @@ object Figurka {
 
     init {
         ModItems.ITEMS.register(MOD_BUS)
+
+        NeoForge.EVENT_BUS.register(ModEvents)
+
+        ModCreativeTabs.CREATIVE_MODE_TABS.register(MOD_BUS)
 
         LOGGER.log(Level.INFO, "Hello world!")
 
