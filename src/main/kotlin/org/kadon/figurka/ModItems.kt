@@ -39,4 +39,9 @@ object ModItems {
     val WHITE_ENERGY_DRINK = ITEMS.registerItem("white_energy_drink") { props ->
         EnergyDrinkItem(props.stacksTo(64).food(WHITE_MONSTOR_DRINK))
     }
+
+    val COFEIN_CHECER = ITEMS.registerItem("coffein_checer") { props ->
+        CaffeineCheckerItem(props.stacksTo(1))
+    }
+
 }

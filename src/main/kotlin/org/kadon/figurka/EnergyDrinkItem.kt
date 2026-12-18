@@ -34,13 +34,37 @@ class EnergyDrinkItem(properties: Properties) : Item(properties) {
             val newCount = data.getInt(NBT_DRINK_COUNT) + 1
             data.putInt(NBT_DRINK_COUNT, newCount)
 
-            if (newCount > 3) {
-
+            if (newCount > 25) {
                 entity.removeEffect(MobEffects.MOVEMENT_SPEED)
                 entity.removeEffect(MobEffects.DIG_SPEED)
                 entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
                 entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
-            } else {
+                entity.addEffect(MobEffectInstance(MobEffects.WITHER, 2400, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.POISON, 1200, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.HUNGER, 6000, 1))
+            }
+            else if (newCount > 15) {
+                entity.removeEffect(MobEffects.MOVEMENT_SPEED)
+                entity.removeEffect(MobEffects.DIG_SPEED)
+                entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.POISON, 1200, 0))
+                entity.addEffect(MobEffectInstance(MobEffects.HUNGER, 6000, 0))
+            }
+            else if (newCount > 10) {
+                entity.removeEffect(MobEffects.MOVEMENT_SPEED)
+                entity.removeEffect(MobEffects.DIG_SPEED)
+                entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.HUNGER, 6000, 0))
+            }
+            else if (newCount > 5) {
+                entity.removeEffect(MobEffects.MOVEMENT_SPEED)
+                entity.removeEffect(MobEffects.DIG_SPEED)
+                entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
+            }
+            else {
 
                 if (isWhite) {
                     entity.addEffect(MobEffectInstance(MobEffects.DIG_SPEED, 900, 0))

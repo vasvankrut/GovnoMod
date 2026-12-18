@@ -1,11 +1,17 @@
 package org.kadon.figurka
 
 import net.neoforged.bus.api.SubscribeEvent
+import net.neoforged.neoforge.event.RegisterCommandsEvent
 import net.neoforged.neoforge.event.tick.PlayerTickEvent
 
 object ModEvents {
 
     private const val DECAY_INTERVAL_TICKS = 6000
+
+    @SubscribeEvent
+    fun onRegisterCommands(event: RegisterCommandsEvent) {
+        ModCommands.register(event.dispatcher)
+    }
 
     @SubscribeEvent
     fun onPlayerTick(event: PlayerTickEvent.Post) {
