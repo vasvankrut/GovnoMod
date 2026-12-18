@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "figurka:block/logo_white_energy_drink_block_side",
+    "down": "figurka:block/logo_white_energy_drink_block_down",
+    "up": "figurka:block/logo_white_energy_drink_block_up",
+    "north": "figurka:block/logo_white_energy_drink_block_side",
+    "south": "figurka:block/logo_white_energy_drink_block_side",
+    "west": "figurka:block/logo_white_energy_drink_block_2side",
+    "east": "figurka:block/logo_white_energy_drink_block_2side"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "figurka:logo_white_energy_drink_block"
+    }
+  ],
+  "result": {
+    "id": "figurka:logo_white_energy_drink",
+    "count": 8
+  }
+}
