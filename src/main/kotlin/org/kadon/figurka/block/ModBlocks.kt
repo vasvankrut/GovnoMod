@@ -13,7 +13,7 @@ object ModBlocks {
     val REGISTRY = DeferredRegister.createBlocks(Figurka.ID)
 
     val TEST_BLOCK: Block by REGISTRY.register("logo_energy_drink_block") { ->
-        Block(
+        FacingBlock(
             BlockBehaviour.Properties.of()
                 .strength(2.0f)
                 .sound(SoundType.NETHERITE_BLOCK)

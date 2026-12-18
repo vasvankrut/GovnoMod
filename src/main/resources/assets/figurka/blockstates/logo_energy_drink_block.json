@@ -1,7 +1,8 @@
 {
   "variants": {
-    "": {
-      "model": "figurka:block/logo_energy_drink_block"
-    }
+    "facing=north": { "model": "figurka:block/logo_energy_drink_block" },
+    "facing=east":  { "model": "figurka:block/logo_energy_drink_block", "y": 90 },
+    "facing=south": { "model": "figurka:block/logo_energy_drink_block", "y": 180 },
+    "facing=west":  { "model": "figurka:block/logo_energy_drink_block", "y": 270 }
   }
 }
