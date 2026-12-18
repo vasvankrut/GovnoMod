@@ -38,4 +38,13 @@ object ModCreativeTabs {
             }
             .build()
     }
+    val FIGURKA_TAB_3: CreativeModeTab by CREATIVE_MODE_TABS.register("figurka_tab_3") { ->
+        CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.${Figurka.ID}.figurka_tab_3"))
+            .icon { ModItems.COFEIN_CHECER.toStack() }
+            .displayItems { _, output ->
+                output.accept(ModItems.COFEIN_CHECER)
+            }
+            .build()
+    }
 }
