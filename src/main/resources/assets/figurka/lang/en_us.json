@@ -1,6 +1,8 @@
 {
-  "item.figurka.energy_drink": "Энергетик",
+  "item.figurka.energy_drink": "Monster",
   "item.figurka.empty_energy_drink": "Пустая банка энергетика",
   "item.figurka.logo_energy_drink": "Секретный ингридиент",
-  "block.figurka.logo_energy_drink_block": "Блок секретного ингридиента"
+  "block.figurka.logo_energy_drink_block": "Блок секретного ингридиента",
+  "item.figurka.white_energy_drink": "White Monster",
+  "item.figurka.logo_white_energy_drink": "Секретный ингридиент White Monster"
 }
