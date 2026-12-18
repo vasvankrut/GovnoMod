@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "figurka:block/ugol_block_side",
+    "down": "figurka:block/block_down",
+    "up": "figurka:block/block_up",
+    "north": "figurka:block/ugol_block_side",
+    "south": "figurka:block/ugol_block_side",
+    "west": "figurka:block/block_2side",
+    "east": "figurka:block/block_2side"
+  }
+}

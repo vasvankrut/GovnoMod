@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "figurka:ugol_block"
+    }
+  ],
+  "result": {
+    "id": "figurka:ugol",
+    "count": 8
+  }
+}

@@ -44,4 +44,15 @@ object ModItems {
         CaffeineCheckerItem(props.stacksTo(1))
     }
 
+    private val EAT_UGOL: FoodProperties by lazy {
+        FoodProperties.Builder()
+            .nutrition(0)
+            .saturationModifier(0f)
+            .alwaysEdible()
+            .build()
+    }
+
+    val UGOL = ITEMS.registerItem("ugol") { props ->
+        AntiCoffeineItem(props.stacksTo(16).food(EAT_UGOL))
+    }
 }

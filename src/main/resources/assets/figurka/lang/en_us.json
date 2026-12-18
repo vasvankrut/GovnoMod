@@ -9,5 +9,8 @@
   "itemGroup.figurka.figurka_tab": "Энергосы",
   "itemGroup.figurka.figurka_tab_2": "Ингридиенты",
   "item.figurka.coffein_checer": "Тестер на кофеин",
-  "itemGroup.figurka.figurka_tab_3": "Предметы"
+  "itemGroup.figurka.figurka_tab_3": "Предметы",
+  "item.figurka.ugol": "Активированный уголь",
+  "block.figurka.ugol_block": "Блок активированного угля",
+  "itemGroup.figurka.figurka_tab_4": "Блоки"
 }

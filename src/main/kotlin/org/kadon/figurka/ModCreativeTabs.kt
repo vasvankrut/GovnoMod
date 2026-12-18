@@ -33,8 +33,8 @@ object ModCreativeTabs {
             .displayItems { _, output ->
                 output.accept(ModItems.LOGO_ENERGY_DRINK)
                 output.accept(ModItems.LOGO_WHITE_ENERGY_DRINK)
-                output.accept(ModBlocks.LOGO_ENERGY_DRINK_BLOCK_ITEM)
-                output.accept(ModBlocks.LOGO_WHITE_ENERGY_DRINK_BLOCK_ITEM)
+//                output.accept(ModBlocks.LOGO_ENERGY_DRINK_BLOCK_ITEM)
+//                output.accept(ModBlocks.LOGO_WHITE_ENERGY_DRINK_BLOCK_ITEM)
             }
             .build()
     }
@@ -44,6 +44,18 @@ object ModCreativeTabs {
             .icon { ModItems.COFEIN_CHECER.toStack() }
             .displayItems { _, output ->
                 output.accept(ModItems.COFEIN_CHECER)
+                output.accept(ModItems.UGOL)
+            }
+            .build()
+    }
+    val FIGURKA_TAB_4: CreativeModeTab by CREATIVE_MODE_TABS.register("figurka_tab_4") { ->
+        CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.${Figurka.ID}.figurka_tab_4"))
+            .icon { ModBlocks.LOGO_ENERGY_DRINK_BLOCK_ITEM.toStack() }
+            .displayItems { _, output ->
+                output.accept(ModBlocks.LOGO_ENERGY_DRINK_BLOCK_ITEM)
+                output.accept(ModBlocks.LOGO_WHITE_ENERGY_DRINK_BLOCK_ITEM)
+                output.accept(ModBlocks.UGOL_BLOCK_ITEM)
             }
             .build()
     }
