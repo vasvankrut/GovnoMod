@@ -1,18 +1,24 @@
 package org.kadon.figurka.block
 
 import org.kadon.figurka.Figurka
+import org.kadon.figurka.ModItems
 import net.minecraft.world.level.block.Block
+import net.minecraft.world.level.block.SoundType
 import net.minecraft.world.level.block.state.BlockBehaviour
 import net.neoforged.neoforge.registries.DeferredRegister
 
-// THIS LINE IS REQUIRED FOR USING PROPERTY DELEGATES
 import thedarkcolour.kotlinforforge.neoforge.forge.getValue
 
 object ModBlocks {
     val REGISTRY = DeferredRegister.createBlocks(Figurka.ID)
 
-    // If you get an "overload resolution ambiguity" error, include the arrow at the start of the closure.
-    val EXAMPLE_BLOCK by REGISTRY.register("example_block") { ->
-        Block(BlockBehaviour.Properties.of().lightLevel { 15 }.strength(3.0f))
+    val TEST_BLOCK: Block by REGISTRY.register("logo_energy_drink_block") { ->
+        Block(
+            BlockBehaviour.Properties.of()
+                .strength(2.0f)
+                .sound(SoundType.NETHERITE_BLOCK)
+        )
     }
+
+    val TEST_BLOCK_ITEM = ModItems.ITEMS.registerSimpleBlockItem("logo_energy_drink_block") { TEST_BLOCK }
 }

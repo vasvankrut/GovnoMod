@@ -1,5 +1,6 @@
 {
   "item.figurka.energy_drink": "Энергетик",
   "item.figurka.empty_energy_drink": "Пустая банка энергетика",
-  "item.figurka.logo_energy_drink": "Секретный ингридиент"
+  "item.figurka.logo_energy_drink": "Секретный ингридиент",
+  "block.figurka.logo_energy_drink_block": "Блок секретного ингридиента"
 }

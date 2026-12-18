@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "figurka:empty_energy_drink"
+    },
+    {
+      "item": "figurka:logo_energy_drink"
+    }
+  ],
+  "result": {
+    "id": "figurka:energy_drink",
+    "count": 1
+  }
+}
