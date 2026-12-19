@@ -68,7 +68,7 @@ class EnergyDrinkItem(properties: Properties) : Item(properties) {
                 entity.removeEffect(MobEffects.MOVEMENT_SPEED)
                 entity.removeEffect(MobEffects.DIG_SPEED)
                 entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1))
-                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 1))
+                entity.addEffect(MobEffectInstance(MobEffects.CONFUSION, 1200, 0))
             } else {
                 if (isWhite) {
                     entity.addEffect(MobEffectInstance(MobEffects.DIG_SPEED, 900, 0))
