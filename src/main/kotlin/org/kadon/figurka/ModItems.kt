@@ -58,4 +58,28 @@ object ModItems {
     val APTECHKA = ITEMS.registerItem("aptechka") { props ->
         AptechkaItems(props.stacksTo(1))
     }
+
+    private val EAT_SHIPUCHKA: FoodProperties by lazy {
+        FoodProperties.Builder()
+            .nutrition(0)
+            .saturationModifier(0f)
+            .alwaysEdible()
+            .build()
+    }
+
+    private val EAT_ADRENALIN: FoodProperties by lazy {
+        FoodProperties.Builder()
+            .nutrition(0)
+            .saturationModifier(0f)
+            .alwaysEdible()
+            .build()
+    }
+
+    val SHIPUCHKA = ITEMS.registerItem("shipuchka") { props ->
+        AntiCoffeineItem(props.stacksTo(16).food(EAT_SHIPUCHKA))
+    }
+
+    val ADRENALIN = ITEMS.registerItem("adrenalin") { props ->
+        AntiCoffeineItem(props.stacksTo(16).food(EAT_ADRENALIN))
+    }
 }

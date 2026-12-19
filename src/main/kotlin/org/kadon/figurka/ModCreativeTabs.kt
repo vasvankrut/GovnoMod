@@ -46,6 +46,7 @@ object ModCreativeTabs {
                 output.accept(ModItems.COFEIN_CHECER)
                 output.accept(ModItems.UGOL)
                 output.accept(ModItems.APTECHKA)
+                output.accept(ModItems.SHIPUCHKA)
             }
             .build()
     }

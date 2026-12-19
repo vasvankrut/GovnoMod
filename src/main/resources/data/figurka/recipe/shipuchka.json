@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:potion"
+    },
+    {
+      "item": "figurka:ugol"
+    }
+  ],
+  "result": {
+    "id": "figurka:shipuchka",
+    "count": 1
+  }
+}
