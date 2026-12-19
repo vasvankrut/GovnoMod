@@ -55,4 +55,7 @@ object ModItems {
     val UGOL = ITEMS.registerItem("ugol") { props ->
         AntiCoffeineItem(props.stacksTo(16).food(EAT_UGOL))
     }
+    val APTECHKA = ITEMS.registerItem("aptechka") { props ->
+        AptechkaItems(props.stacksTo(1))
+    }
 }

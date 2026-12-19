@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "figurka:coffein_checer"
+    },
+    {
+      "item": "figurka:ugol_block"
+    }
+  ],
+  "result": {
+    "id": "figurka:aptechka",
+    "count": 1
+  }
+}
