@@ -1,17 +1,15 @@
 package org.kadon.figurka
 
-import net.minecraft.world.effect.MobEffectInstance
-import net.minecraft.world.effect.MobEffects
 import net.minecraft.world.food.FoodProperties
 import net.minecraft.world.item.Item
 import net.neoforged.neoforge.registries.DeferredRegister
-import org.kadon.figurka.EnergyDrinkItem
 
 object ModItems {
     val ITEMS: DeferredRegister.Items = DeferredRegister.createItems(Figurka.ID)
     val EMPTY_ENERGY_DRINK = ITEMS.registerSimpleItem("empty_energy_drink", Item.Properties())
     val LOGO_ENERGY_DRINK = ITEMS.registerSimpleItem("logo_energy_drink", Item.Properties())
     val LOGO_WHITE_ENERGY_DRINK = ITEMS.registerSimpleItem("logo_white_energy_drink", Item.Properties())
+    val KARTON = ITEMS.registerSimpleItem("karton", Item.Properties())
 
     private val MONSTOR_DRINK: FoodProperties by lazy {
         FoodProperties.Builder()
@@ -56,7 +54,7 @@ object ModItems {
         AntiCoffeineItem(props.stacksTo(16).food(EAT_UGOL))
     }
     val APTECHKA = ITEMS.registerItem("aptechka") { props ->
-        AptechkaItems(props.stacksTo(1))
+        UseItemPKM(props.stacksTo(1))
     }
 
     private val EAT_SHIPUCHKA: FoodProperties by lazy {

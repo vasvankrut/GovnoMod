@@ -3,12 +3,15 @@
   "category": "misc",
   "pattern": [
     "III",
-    "I I",
+    "IKI",
     "III"
   ],
   "key": {
     "I": {
       "item": "figurka:ugol"
+    },
+    "K": {
+      "item": "figurka:karton"
     }
   },
   "result": {

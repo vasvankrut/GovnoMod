@@ -33,6 +33,7 @@ object ModCreativeTabs {
             .displayItems { _, output ->
                 output.accept(ModItems.LOGO_ENERGY_DRINK)
                 output.accept(ModItems.LOGO_WHITE_ENERGY_DRINK)
+                output.accept(ModItems.KARTON)
 //                output.accept(ModBlocks.LOGO_ENERGY_DRINK_BLOCK_ITEM)
 //                output.accept(ModBlocks.LOGO_WHITE_ENERGY_DRINK_BLOCK_ITEM)
             }
@@ -44,9 +45,10 @@ object ModCreativeTabs {
             .icon { ModItems.COFEIN_CHECER.toStack() }
             .displayItems { _, output ->
                 output.accept(ModItems.COFEIN_CHECER)
-                output.accept(ModItems.UGOL)
                 output.accept(ModItems.APTECHKA)
+                output.accept(ModItems.UGOL)
                 output.accept(ModItems.SHIPUCHKA)
+                output.accept(ModItems.ADRENALIN)
             }
             .build()
     }

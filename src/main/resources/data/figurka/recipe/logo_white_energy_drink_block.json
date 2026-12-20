@@ -3,12 +3,15 @@
   "category": "misc",
   "pattern": [
     "III",
-    "I I",
+    "IKI",
     "III"
   ],
   "key": {
     "I": {
       "item": "figurka:logo_white_energy_drink"
+    },
+    "K": {
+      "item": "figurka:karton"
     }
   },
   "result": {
