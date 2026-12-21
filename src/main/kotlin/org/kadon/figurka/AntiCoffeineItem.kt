@@ -43,7 +43,7 @@ class AntiCoffeineItem(properties: Properties) : Item(properties) {
                     data.putInt(EnergyDrinkItem.NBT_DRINK_COUNT, newCount)
                 }
                 isShipuchka -> {
-                    val newCount = (currentCount - 5).coerceAtLeast(0)
+                    val newCount = (currentCount - 10).coerceAtLeast(0)
                     entity.removeEffect(MobEffects.MOVEMENT_SLOWDOWN)
                     entity.removeEffect(MobEffects.CONFUSION)
                     entity.addEffect(MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 30, 1))

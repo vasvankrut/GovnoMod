@@ -25,7 +25,6 @@ class CaffeineCheckerItem(properties: Properties) : Item(properties) {
             player.sendSystemMessage(Component.literal("Уровень кофеина: $caffeineLevel. Опасное значение: 5"))
         }
 
-        // Добавляем небольшой кулдаун (0.5 сек = 10 тиков), чтобы не спамить в чат при зажатии ПКМ
         player.cooldowns.addCooldown(this, 10)
 
         return InteractionResultHolder.sidedSuccess(stack, level.isClientSide)

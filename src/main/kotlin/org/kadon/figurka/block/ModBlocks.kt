@@ -14,7 +14,7 @@ object ModBlocks {
     val LOGO_ENERGY_DRINK_BLOCK: Block by REGISTRY.register("logo_energy_drink_block") { ->
         FacingBlock(
             BlockBehaviour.Properties.of()
-                .strength(2.0f)
+                .strength(0.5f)
                 .sound(SoundType.NETHERITE_BLOCK)
         )
     }
@@ -22,7 +22,7 @@ object ModBlocks {
     val LOGO_WHITE_ENERGY_DRINK_BLOCK: Block by REGISTRY.register("logo_white_energy_drink_block") { ->
         FacingBlock(
             BlockBehaviour.Properties.of()
-                .strength(2.0f)
+                .strength(0.5f)
                 .sound(SoundType.NETHERITE_BLOCK)
         )
     }
@@ -30,7 +30,7 @@ object ModBlocks {
     val UGOL_BLOCK: Block by REGISTRY.register("ugol_block") { ->
         FacingBlock(
             BlockBehaviour.Properties.of()
-                .strength(2.0f)
+                .strength(0.5f)
                 .sound(SoundType.NETHERITE_BLOCK)
         )
     }
